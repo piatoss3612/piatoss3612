@@ -8,6 +8,8 @@
   <a href="https://keplr.app"><kbd><img src="assets/keplr-link-icon.png" width="16" height="16" alt=""> KEPLR ↗</kbd></a>
   &nbsp;&nbsp;
   <a href="https://vizor.cash"><kbd><img src="assets/vizor-link-icon.png" width="16" height="16" alt=""> VIZOR ↗</kbd></a>
+  &nbsp;&nbsp;
+  <a href="https://vizor.cash/vault/"><kbd><img src="assets/vizor-vault-link-icon.png" width="16" height="16" alt=""> VIZOR VAULT ↗</kbd></a>
 </p>
 
 </div>
